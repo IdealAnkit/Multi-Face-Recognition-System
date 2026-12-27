@@ -11,7 +11,7 @@ data/
     └── {ID}_{Name}/
         ├── face_01.jpg to face_20.jpg  # 20 face samples
         ├── thumbnail.jpg               # Profile picture
-        ├── embeddings.npy              # Face embeddings (128-D vectors)
+        ├── embeddings.npy              # Face embeddings (512-D vectors)
         ├── embedding_mean.npy          # Average embedding
         └── meta.json                   # Metadata (name, ID, date)
 ```

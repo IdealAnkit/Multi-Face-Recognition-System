@@ -119,7 +119,7 @@ Say goodbye to long queues and manual attendance marking! This **intelligent att
 
 - **FaceNet** architecture
 - VGGFace2 pre-trained
-- 128-D face embeddings
+- 512-D face embeddings
 - Cosine similarity matching
 
 ### 🎨 **Visual Feedback**
@@ -511,7 +511,7 @@ Registration_Number,Name,Date,Time,Status
 **InceptionResnetV1**
 
 - Pre-trained on VGGFace2
-- 128-dimensional embeddings
+- 512-dimensional embeddings
 - Cosine similarity matching
 - Threshold: 0.6
 
@@ -585,8 +585,8 @@ Multi_Face_Recognition/
 │       ├── 📂 22105131004_Ankit_Kumar/
 │       │   ├── 🖼️ face_01.jpg → face_20.jpg
 │       │   ├── 🖼️ thumbnail.jpg
-│       │   ├── 🔢 embeddings.npy          (20 x 128 vectors)
-│       │   ├── 🔢 embedding_mean.npy      (1 x 128 vector)
+│       │   ├── 🔢 embeddings.npy          (20 x 512 vectors)
+│       │   ├── 🔢 embedding_mean.npy      (1 x 512 vector)
 │       │   └── 📋 meta.json
 │       │
 │       ├── 📂 00123_Tapan_kumar/
@@ -628,7 +628,7 @@ Registration_Number,Name,Date,Time,Status
 <details>
 <summary><b>🔢 embedding_mean.npy</b></summary>
 
-- **Shape**: (128,)
+- **Shape**: (512,)
 - **Type**: float32
 - **Purpose**: Average of 20 face embeddings
 - **Usage**: Face matching via cosine similarity
@@ -970,7 +970,7 @@ pip install numpy==1.26.4 Pillow==10.2.0 torch==2.2.0 torchvision==0.17.0
 | Technology  | Reason                                               | Version           |
 | ----------- | ---------------------------------------------------- | ----------------- |
 | **PyTorch** | Industry-standard, excellent GPU support             | 2.2.0             |
-| **FaceNet** | State-of-the-art face recognition (128-D embeddings) | InceptionResnetV1 |
+| **FaceNet** | State-of-the-art face recognition (512-D embeddings) | InceptionResnetV1 |
 | **MTCNN**   | Robust multi-face detection with landmarks           | Latest            |
 | **OpenCV**  | Mature, fast, reliable computer vision library       | 4.x               |
 | **NumPy**   | Efficient numerical operations & array handling      | 1.26.4            |
